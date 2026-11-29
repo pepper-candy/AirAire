@@ -237,4 +237,7 @@ test/                 one-shot API / Telegram / Futu pings
 
 ---
 
-[MIT](LICENSE) — Pepper Candy, 2026.
+© 2026 Pepper Candy. All rights reserved.
+
+Unauthorized copying, modification, distribution, or use of this software, via any medium, is strictly prohibited.
+
